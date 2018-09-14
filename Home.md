@@ -11,6 +11,7 @@ Example with release 0.9.0
 
 - Start a new release from develop branch (git hf release start 0.9.0).
 - Change the release name in pygtftk/version.py
+- Change the release name in doc/manual/source/conf.py
 - test.
 - build doc.
 - Commit your changes.
