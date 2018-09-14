@@ -15,8 +15,8 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Start a new release from develop branch (git hf release start 0.9.0).
 - type `make release`
 - Install the package using `python setup.py install`
-- Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
 - Perform doctests by using `make nose`.
+- Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
 - build doc using the following procedure: 
     - `cd docs/manual/`
     - `rm -rf build/`
