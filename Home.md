@@ -12,6 +12,7 @@ Example with release 0.9.0
 
 - Start a new release from develop branch (git hf release start 0.9.0).
 - type `make release`
+- Install the package using `python setup.py install`
 - test.
 - build doc.
 - Change the release name in `pygtftk/version.py`
