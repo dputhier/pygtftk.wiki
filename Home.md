@@ -20,7 +20,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - build doc using the following procedure: 
     - `cd docs/manual/`
     - `rm -rf build/`
-    - `make html``
+    - `make html`
     - Check doc has no errors.
     - `git add build/html/*`
     - `git commit -m 'updated doc'`
