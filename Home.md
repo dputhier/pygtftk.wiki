@@ -19,8 +19,7 @@ Example with release 0.9.0
 - Commit your changes.
 - Check this release is pypiable.
    - `rm -rf dist; python setup.py bdist_wheel`
-   - try to install the package using:
-          - pip install  dist/pygtftk-....whl
+   - try to install the package using `pip install  dist/pygtftk-....whl`
 - type 'make unrelease'
 - Publish the release using "git hf release finish 0.9.0"
 - On the github page. Delete the tag. 
@@ -30,7 +29,7 @@ Example with release 0.9.0
 
 Make a release for OSX and Linux. and publish them using:
 
-- twine upload dist/*
+- `twine upload dist/*`
 
 ### Hotfix
 
