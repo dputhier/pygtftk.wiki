@@ -10,11 +10,21 @@ For git hubflow usage see 'https://datasift.github.io/gitflow/GitFlowForGitHub.h
 #### Preparing the new release tag on github
 Example with release 0.9.0
 
+When everything seems to be ok you can go for a release. Follow these rules.
+
 - Start a new release from develop branch (git hf release start 0.9.0).
 - type `make release`
 - Install the package using `python setup.py install`
-- test.
-- build doc.
+- Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
+- Perform doctests by using `make nose`.
+- build doc using the following procedure: 
+    - `cd docs/manual/`
+    - `rm -rf build/`
+    - `make html``
+    - Check doc has no errors.
+    - `git add build/html/*`
+    - `git commit -m 'updated doc'`
+- `cd ../..; make clean` 
 - Change the release name in `pygtftk/version.py`
 - Change the release name in `doc/manual/source/conf.py`
 - Commit your changes.
