@@ -15,6 +15,8 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Start a new release from develop branch (git hf release start 0.9.0).
 - type `make release`
 - Install the package using `python setup.py install`
+- Change the release name in `pygtftk/version.py`
+- Change the release name in `doc/manual/source/conf.py`
 - Perform doctests by using `make nose`.
 - Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
 - build doc using the following procedure: 
@@ -25,8 +27,6 @@ When everything seems to be ok you can go for a release. Follow these rules.
     - `git add build/html/*`
     - `git commit -m 'updated doc'`
 - `cd ../..; make clean` 
-- Change the release name in `pygtftk/version.py`
-- Change the release name in `doc/manual/source/conf.py`
 - Commit your changes.
 - Check this release is pypiable.
    - `rm -rf dist; python setup.py bdist_wheel`
