@@ -28,19 +28,22 @@ When everything seems to be ok you can go for a release. Follow these rules.
     - `git commit -m 'updated doc'`
 - `cd ../..; make clean` 
 - Commit your changes.
-- Check this release is pypiable.
+- Under OSX, check this release is pypiable.
    - `rm -rf dist; python setup.py bdist_wheel`
    - try to install the package using `pip install  dist/pygtftk-....whl`
+   - You may upload the release with twine.
 - type 'make unrelease'
-- Publish the release using "git hf release finish 0.9.0"
+- Publish the release using `git hf release finish 0.9.0`
 - On the github page. Delete the tag. 
 - Create the tag through the gitub interface.
 
-#### Posting the release on Pypi
+#### Creating Pypi/manylinux compliant packages for Linux
 
-Make a release for OSX and Linux. and publish them using:
+- First install the docker image using: `docker pull quay.io/pypa/manylinux1_x86_64`
+- Run the container using, for instance: `docker run -i -t a3823a95d368 /bin/bash`
+- Create a directory `mkdir -p /io  && cd /io`
+- Clone pygtftk `git clone https://github.com/dputhier/pygtftk.git .`.
 
-- `twine upload dist/*`
 
 ### Hotfix
 
