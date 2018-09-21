@@ -12,7 +12,7 @@ Example with release 0.9.0
 
 When everything seems to be ok you can go for a release. Follow these rules.
 
-- Start a new release from develop branch (git hf release start 0.9.0).
+- Start a new release from develop branch (`git hf release start 0.9.0`).
 - type `make release`
 - Install the package using `python setup.py install`
 - Change the release name in `pygtftk/version.py`
