@@ -46,6 +46,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - `cd manylinux/`
 - `chmod u+x build_wheels.sh `
 - `./build_wheels.sh`
+- Upload the package on Pypi using `twine upload wheelhouse`
 
 ### Hotfix
 
