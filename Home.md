@@ -32,7 +32,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
    - `rm -rf dist; python setup.py bdist_wheel`
    - try to install the package using `pip install  dist/pygtftk-....whl`
    - You may upload the release with twine.
-- type 'make unrelease'
+- type `make unrelease`
 - Publish the release using `git hf release finish 0.9.0`
 - On the github page. Delete the tag. 
 - Create the tag through the gitub interface.
