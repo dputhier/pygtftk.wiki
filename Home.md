@@ -42,8 +42,10 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - First install the docker image using: `docker pull quay.io/pypa/manylinux1_x86_64`
 - Run the container using, for instance: `docker run -i -t a3823a95d368 /bin/bash`
 - Create a directory `mkdir -p /io  && cd /io`
-- Clone pygtftk `git clone https://github.com/dputhier/pygtftk.git .`.
-
+- Clone pygtftk `git clone https://github.com/dputhier/pygtftk.git .`
+- `cd manylinux/`
+- `chmod u+x build_wheels.sh `
+- `./build_wheels.sh`
 
 ### Hotfix
 
