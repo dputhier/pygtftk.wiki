@@ -26,6 +26,10 @@ When everything seems to be ok you can go for a release. Follow these rules.
     - Check doc has no errors.
     - `git add build/html/*`
     - `git commit -m 'updated doc'`
+    - Copy images from build folder to source.
+         - `cp build/html/*png source/`
+         - `git add source/*png`
+         - `git commit -m "updated source img"`
 - `cd ../..; make clean` 
 - Commit your changes.
 - Under OSX, check this release is pypiable.
