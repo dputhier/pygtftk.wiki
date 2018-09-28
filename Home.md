@@ -20,7 +20,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Perform doctests by using `make nose`.
 - Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
 - build doc using the following procedure: 
-    - `cd docs/manual/`
+    - `cd docs`
     - `rm -rf build/`
     - `make html`
     - Check doc has no errors.
