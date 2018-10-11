@@ -16,7 +16,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - type `make release`
 - Install the package using `python setup.py install`
 - Change the release name in `pygtftk/version.py`
-- Change the release name in `doc/manual/source/conf.py`
+- Change the release name in `docs/source/conf.py`
 - Perform doctests by using `make nose`.
 - Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
 - build doc using the following procedure: 
