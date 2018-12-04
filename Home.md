@@ -52,6 +52,11 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - `./build_wheels.sh`
 - Upload the package on Pypi using `twine upload wheelhouse`
 
+#### Creating conda build
+
+- go to the conda folder and `conda-build --python=3.5  .`
+- go to the conda folder and `conda-build --python=3.6  .`
+
 ### Hotfix
 
 A special case of branch starting from master with modifications not to be directly included in develop branch (but upon merge with master).
