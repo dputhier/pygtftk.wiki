@@ -54,7 +54,20 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Upload the package on Pypi using `twine upload wheelhouse_manylinux`
 
 #### Creating conda build
-- docker pull bioconda/bioconda-utils-build-env
+
+The sha256 needs to be computed from the archive available from github using:
+
+- `openssl sha256 pygtftk-0.9.10.tar.gz`
+
+Change the sha256 in the meta.yaml, add, push.
+
+- For UNIX:
+     - `docker pull bioconda/bioconda-utils-build-env`
+     - `docker run -i -t afaba8d50ce4 /bin/bash`
+     - `mkdir -p /io & cd /io`
+     - `git clone https://github.com/dputhier/pygtftk.git .`
+     - `cd conda & conda-build .`
+
 -Under OSX do
     - go to the conda folder and `conda-build --python=3.5  .`
     - go to the conda folder and `conda-build --python=3.6  .`
