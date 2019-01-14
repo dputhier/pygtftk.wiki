@@ -54,9 +54,10 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Upload the package on Pypi using `twine upload wheelhouse_manylinux`
 
 #### Creating conda build
-
-- go to the conda folder and `conda-build --python=3.5  .`
-- go to the conda folder and `conda-build --python=3.6  .`
+- docker pull bioconda/bioconda-utils-build-env
+-Under OSX do
+    - go to the conda folder and `conda-build --python=3.5  .`
+    - go to the conda folder and `conda-build --python=3.6  .`
 
 ### Hotfix
 
