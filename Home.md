@@ -47,6 +47,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Run the container using, for instance: `docker run -i -t a3823a95d368 /bin/bash`
 - Create a directory `mkdir -p /io  && cd /io`
 - Clone pygtftk `git clone https://github.com/dputhier/pygtftk.git .`
+- `touch release_in_progress`
 - `cd manylinux/`
 - `chmod u+x build_wheels.sh `
 - `./build_wheels.sh`
