@@ -43,14 +43,9 @@ When everything seems to be ok you can go for a release. Follow these rules.
 
 #### Creating Pypi/manylinux compliant packages for Linux
 
-- First install the docker image using: `docker pull quay.io/pypa/manylinux1_x86_64`
-- Run the container using, for instance: `docker run -i -t a3823a95d368 /bin/bash`
-- Create a directory `mkdir -p /io  && cd /io`
-- Clone pygtftk `git clone https://github.com/dputhier/pygtftk.git .`
-- `touch release_in_progress`
-- `cd manylinux/`
-- `chmod u+x build_wheels.sh `
-- `./build_wheels.sh`
+Simply type:
+
+- `make release_pip`
 - Upload the package on Pypi using `twine upload wheelhouse_manylinux`
 
 #### Creating conda build
