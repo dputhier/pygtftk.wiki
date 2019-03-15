@@ -1,5 +1,8 @@
 # Welcome to the pygtftk wiki!
 
+## For users
+
+Please look at the [git repository](https://github.com/dputhier/pygtftk).
 
 ## For developpers
 
