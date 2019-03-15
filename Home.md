@@ -51,7 +51,7 @@ Change the sha256 in the meta.yaml, add, push.
      - `git clone https://github.com/dputhier/pygtftk.git .`
      - `cd conda & conda-build .`
 
--Under OSX do:
+- Under OSX do:
 
     -  Go to the conda folder and `conda-build --python=3.6  .`
 
