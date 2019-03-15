@@ -17,30 +17,14 @@ When everything seems to be ok you can go for a release. Follow these rules.
 
 - Start a new release from develop branch (`git hf release start 0.9.0`).
 - type `make release`
-- Install the package using `python setup.py install`
-- Change the release name in `pygtftk/version.py`
-- Change the release name in `docs/source/conf.py`
-- Perform doctests by using `make nose`.
-- Perform functional tests using `make test_para -j 3`. Adapt -j to your needs.
-- build doc using the following procedure: 
-    - `cd docs`
-    - `rm -rf build/`
-    - `make html`
-    - Check doc has no errors.
-    - `git add build/html/*`
-    - `git commit -m 'updated doc'`
-    - Copy images from build folder to source.
-         - `cp build/html/*png source/_static`
-         - `git add source/_static*png`
-         - `git commit -m "updated source img"`
-- `cd ..; make clean` 
-- Commit your changes.
+- type `make release_bump VER=x.x.x`
+- type `make release_test` and check the tests.
+- type `make release_nose` and check the tests.
+- type `make release_doc` and check the doc.
 - Under OSX, check this release is pypiable.
    - `rm -rf dist; python setup.py bdist_wheel`
-   - try to install the package using `pip install  dist/pygtftk-....whl`
-   - You may upload the release with twine.
-- type `make unrelease`
-- Publish the release using `git hf release finish 0.9.0`
+   - try to install the package using `pip install  wheels/pygtftk-....whl`
+- Publish the release to master using `git hf release finish x.x.x`
 - On the github page. Delete the tag. 
 - Create the tag through the gitub interface.
 
@@ -48,7 +32,8 @@ When everything seems to be ok you can go for a release. Follow these rules.
 
 Simply type:
 
-- `make release_pip`
+- type `make release_pip_unix` and check the log in the wheels directory and the version.
+- type `make release_pip_osx`. Check the version.
 - Upload the package on Pypi using `twine upload wheelhouse_manylinux`
 
 #### Creating conda build
