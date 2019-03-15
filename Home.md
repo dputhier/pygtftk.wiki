@@ -60,8 +60,8 @@ Change the sha256 in the meta.yaml, add, push.
 
 A special case of branch starting from master with modifications not to be directly included in develop branch (but upon merge with master).
 
-- git hf hotfix start "0.9.1"
-- git hf hotfix finish "0.9.1"
+- git hf hotfix start "x.x.x"
+- git hf hotfix finish "x.x.x"
 
 
 
