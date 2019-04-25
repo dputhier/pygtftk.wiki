@@ -23,7 +23,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - type `make release_doc` and check the doc.
 - Under OSX, check this release is pypiable.
    - `rm -rf dist; python setup.py bdist_wheel`
-   - try to install the package using `pip install  wheels/pygtftk-....whl`
+   - try to install the package using `pip install  dist/pygtftk-....whl`
 - Publish the release to master using `git hf release finish x.x.x`
 - On the github page. Delete the tag. 
 - Create the tag through the gitub interface.
