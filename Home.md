@@ -16,7 +16,7 @@ Example with release 0.9.0
 When everything seems to be ok you can go for a release. Follow these rules.
 
 - Start a new release from develop branch (`git hf release start 0.9.0`).
-- type `make release`
+- type `make release VER=x.x.x`
 - type `make release_bump VER=x.x.x`
 - type `make release_test` and check the tests.
 - type `make release_nose` and check the tests.
