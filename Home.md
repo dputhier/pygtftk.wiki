@@ -16,6 +16,8 @@ Example with release 0.9.0
 When everything seems to be ok you can go for a release. Follow these rules.
 
 - Start a new release from develop branch (`git hf release start 0.9.0`).
+- Ensure you have all python packages required for developement `pip install "pygtftk[dev]"`
+- Try installing the current version `make install`
 - type `make release VER=x.x.x`
 - type `make release_bump VER=x.x.x`
 - type `make release_test` and check the tests.
