@@ -65,5 +65,9 @@ A special case of branch starting from master with modifications not to be direc
 - git hf hotfix start "x.x.x"
 - git hf hotfix finish "x.x.x"
 
+Merge if required and type:
+- git push origin:hotfix/x.x.x
+- git push origin "x.x.x"
+
 
 
