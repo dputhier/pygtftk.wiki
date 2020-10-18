@@ -55,7 +55,7 @@ Change the sha256 in the meta.yaml, add, push.
 
 - Under OSX do:
 
-    -  Go to the conda folder and `conda-build --python=3.6  .`
+    -  Go to the conda folder and `conda build --python 3.7`
 
 
 ### Hotfix
