@@ -48,7 +48,7 @@ Change the sha256 in the meta.yaml, add, push.
 
 - For UNIX:
      - `docker pull bioconda/bioconda-utils-build-env`
-     - `docker run -i -t afaba8d50ce4 /bin/bash`
+     - `docker run -i -t bioconda/bioconda-utils-build-env /bin/bash`
      - `mkdir -p /io & cd /io`
      - `git clone https://github.com/dputhier/pygtftk.git .`
      - `cd conda & conda-build .`
