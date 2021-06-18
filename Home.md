@@ -46,16 +46,25 @@ The sha256 needs to be computed from the archive available from github using:
 
 Change the sha256 in the meta.yaml, add, push.
 
-- For UNIX:
-     - `docker pull bioconda/bioconda-utils-build-env`
-     - `docker run -i -t bioconda/bioconda-utils-build-env /bin/bash`
-     - `mkdir -p /io && cd /io`
-     - `git clone https://github.com/dputhier/pygtftk.git .`
-     - `cd conda && conda-build .`
+- Check everything is working:
 
-- Under OSX do:
+     - For UNIX:
 
-    -  Go to the conda folder and `conda build --python 3.7`
+          - `docker pull bioconda/bioconda-utils-build-env`
+          - `docker run -i -t bioconda/bioconda-utils-build-env /bin/bash`
+          - `mkdir -p /io && cd /io`
+          - `git clone https://github.com/dputhier/pygtftk.git .`
+          - `cd conda && conda-build .`
+
+     - Under OSX do:
+
+         -  Go to the conda folder and `conda build --python 3.7`
+
+- Fork https://github.com/bioconda/bioconda-recipes
+
+         - Change recipes/pygtftk/meta.yaml
+         - Bump version and SHA.
+         - create a PR
 
 
 ### Hotfix
