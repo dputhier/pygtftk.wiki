@@ -40,30 +40,39 @@ Simply type:
 
 #### Creating conda build
 
-The sha256 needs to be computed from the archive available from github using:
+- The sha256 needs to be computed from the archive available from github using:
 
-- `openssl sha256 pygtftk-0.9.10.tar.gz`
+          - `openssl sha256 pygtftk-0.9.10.tar.gz`
 
-Change the sha256 in the meta.yaml, add, push.
+- Clone the bioconda/recipe repo
+
+          - clone the bioconda-recipes forked repo at https://github.com/dputhier/bioconda-recipes
+          - cd bioconda-recipes/recipes/pygtftk
+
+- Change 
+
+         - Bump the version, the sha256 (set build: number to 0 ?) in the meta.yaml.
+         - git add/commit/push
 
 - Check everything is working:
 
      - For UNIX:
 
+
           - `docker pull bioconda/bioconda-utils-build-env`
-          - `docker run -i -t bioconda/bioconda-utils-build-env /bin/bash`
+          - `docker create --mount type=bind,source=/tmp,target=/tmp/out -i -t --name mybioconda bioconda/bioconda-utils-build-env /bin/bash`
+          - `docker start mybioconda`
+          - `docker attach mybioconda`
           - `mkdir -p /io && cd /io`
-          - `git clone https://github.com/dputhier/pygtftk.git .`
-          - `cd conda && conda-build .`
+          - `git clone https://github.com/dputhier/bioconda-recipes .` # the forked version
+          - `cd bioconda-recipes/recipes/pygtftk && conda-build .`
 
      - Under OSX do:
 
-         -  Go to the conda folder and `conda build --python 3.7`
+         -  Go to the bioconda-recipes/recipes/pygtftk folder and `conda-build .`
 
 - Fork https://github.com/bioconda/bioconda-recipes
 
-         - Change recipes/pygtftk/meta.yaml
-         - Bump version and SHA.
          - create a PR
 
 
