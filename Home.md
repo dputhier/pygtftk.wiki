@@ -65,7 +65,7 @@ Simply type:
           - `docker attach mybioconda`
           - `mkdir -p /io && cd /io`
           - `git clone https://github.com/dputhier/bioconda-recipes .` # the forked version
-          - `cd bioconda-recipes/recipes/pygtftk && conda-build .`
+          - `cd recipes/pygtftk && conda-build .`
 
      - Under OSX do:
 
