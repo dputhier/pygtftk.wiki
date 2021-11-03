@@ -20,7 +20,7 @@ When everything seems to be ok you can go for a release. Follow these rules.
 - Try installing the current version `make install`
 - type `make release VER=x.x.x`
 - type `make release_bump VER=x.x.x`
-- type `make release_test` and check the tests.
+- type `make release_test` and check the tests (or use the parallelized version *e.g.* `make test_para -j 14`). 
 - type `make release_nose` and check the tests.
 - type `make release_doc` and check the doc.
 - Under OSX, check this release is pypiable.
