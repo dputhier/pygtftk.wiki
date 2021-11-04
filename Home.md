@@ -69,7 +69,7 @@ Simply type:
 
      - Under OSX do:
 
-         -  Go to the bioconda-recipes/recipes/pygtftk folder and `conda-build .`
+         -  Go to the bioconda-recipes/recipes/pygtftk folder and `conda build --python 3.8 .`
 
 - Fork https://github.com/bioconda/bioconda-recipes
 
