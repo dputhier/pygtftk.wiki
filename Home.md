@@ -59,12 +59,11 @@ Simply type:
      - For UNIX:
 
 
-          - `docker pull quay.io/bioconda/bioconda-utils-build-env-cos7`
+          - `docker pull quay.io/bioconda/bioconda-utils-build-env`
           - `docker create --mount type=bind,source=/tmp,target=/tmp/out -i -t --name mybioconda bioconda/bioconda-utils-build-env /bin/bash`
-          - or `docker create --mount type=bind,source=/tmp,target=/tmp/out -i -t --name mybioconda_cos7 quay.io/bioconda/bioconda-utils-build-env-cos7  /bin/bash`
           - `docker start mybioconda`
           - `docker attach mybioconda`
-          - `mkdir -p /io && cd /io`
+          - `mkdir -p /io && cd /io` 
           - `git clone https://github.com/dputhier/bioconda-recipes .` # the forked version
           - `cd recipes/pygtftk && conda-build .`
 
