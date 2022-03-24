@@ -15,11 +15,11 @@ Example with release 0.9.0
 
 When everything seems to be ok you can go for a release. Follow these rules.
 
-- Start a new release from develop branch (`git hf release start v0.9.0`).
+- Start a new release from develop branch (`THIS_VER="0.9.0"; git hf release start v$THIS_VER`).
 - Ensure you have all python packages required for developement `pip install "pygtftk[dev]"`
 - Try installing the current version `make install`
-- type `make release VER=x.x.x`
-- type `make release_bump VER=x.x.x`
+- type `make release VER=$THIS_VER`
+- type `make release_bump VER=$THIS_VER`
 - type `make release_test` and check the tests (or use the parallelized version *e.g.* `make test_para -j 14`). 
 - type `make release_nose` and check the tests.
 - type `make release_doc` and check the doc.
@@ -65,11 +65,11 @@ Simply type:
           - `docker attach mybioconda`
           - `mkdir -p /io && cd /io` 
           - `git clone https://github.com/dputhier/bioconda-recipes .` # the forked version
-          - `cd recipes/pygtftk && conda-build --python 3.8 .`
+          - `cd recipes/pygtftk && conda-build --python 3.9 .`
 
      - Under OSX do:
 
-         -  Go to the bioconda-recipes/recipes/pygtftk folder and `conda build --python 3.8 .`
+         -  Go to the bioconda-recipes/recipes/pygtftk folder and `conda build --python 3.9 .`
 
 - Fork https://github.com/bioconda/bioconda-recipes
 
